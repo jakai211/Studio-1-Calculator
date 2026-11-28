@@ -1,5 +1,7 @@
 # Individual IS373 project record
 
+**Review 2 Build update · November 28, 2026.** Current user-supplied submission target: **December 1, 2026, 1 p.m. EST**. The earlier Plan dates and proposals below are preserved as historical context. The two dated Build updates distinguish implemented/local evidence from pending hosted foundations. AI drafted implementation and checks; no learner explanations or peer feedback are supplied by this update.
+
 **Plan review · November 17, 2026 · Jakai.** This extends the existing calculator record. The portfolio redesign and Linux/Docker RAG application are **planned**, not completed applications. Existing calculator evidence is retained below. SteamTrophies belongs to another class; it is not an IS373 deliverable or a claim of sole authorship. Private career reflection stays in Canvas.
 
 **Research-review index**
@@ -14,6 +16,32 @@
 The [published course milestones](https://github.com/kaw393939/is373-studio/blob/main/docs/course/milestones.md) and [research-review template](https://github.com/kaw393939/is373-studio/blob/main/docs/templates/project-record.md) were inspected November 17. Plan is due November 17 at 1 p.m. Eastern; hosted foundations are required at Build, November 24. The authenticated Canvas page was not accessible during research; the public course source supplied the checklist.
 
 ## 1. Portfolio + career research
+
+### Review 2 Build — November 28, 2026
+
+**Changed**
+
+- Updated [little-hours build branch](https://github.com/jakai211/little-hours-demo/tree/review2/devops-evidence) toward Deployment Engineer / DevOps while retaining the existing design, original projects and deployment infrastructure. Revised the earlier multipage decision to a single page with expandable case studies, per the user's preservation requirement.
+- Added the calculator deployment case study using the existing November 17 evidence: instructor-supplied image, replacement droplet, DNS → Traefik/TLS → container, recorded 6 × 7 = 42/200, divide-by-zero 400 and numeric-string 422. These are historical results; the server was not contacted now.
+- Added bounded [SteamTrophies contribution evidence](https://github.com/jakai211/SteamTrophies/commit/f3f96fbdf793c0b110c2acf1173eb7dfe4ac7dd9): catalog batching/progress and RabbitMQ requests, database transaction/state handling, achievement processing. GitHub attributes this commit to jakai211; source inspection does not establish runtime success, sole authorship or installation of scheduled jobs. **Another class, portfolio only.** This supersedes the Plan's unsubstantiated-contribution boundary without deleting its history.
+- Added the separate RAG project marked in progress. Expanded career comparisons with original AWS Graduate DevOps, Jeen deployment and Pump backend postings; sources and eligibility limits are in [PROJECT-SOURCES.md](https://github.com/jakai211/little-hours-demo/blob/review2/devops-evidence/PROJECT-SOURCES.md).
+
+**Checked**
+
+- Existing portfolio validator passed locally. Assistant browser observed 1280-pixel and 390-pixel layouts without horizontal overflow; Projects/About anchors and expanded evidence worked. [Check record](https://github.com/jakai211/little-hours-demo/blob/review2/devops-evidence/REVIEW2-CHECKS.md). No user usability test, complete accessibility audit or fresh deployment check is claimed.
+- Reviewed the existing Studio 1, little-hours and login/Studio 2 repositories as the same class progression. Preserved calculator history and LEARNING.md. AI observations do not fill the previously recorded learner gaps.
+- GitHub image CI status must be read from the build PR; it is not a deployment result.
+
+**Next**
+
+- User reviews content and supplies any corrections/contact email and actual peer feedback later. Missing learner explanations remain missing.
+- When the user turns on DigitalOcean, inspect the existing proxy/network/domain assignments; verify intended HTTPS endpoints before changing any route. The recorded calculator QA hostname may conflict with portfolio defaults. Do not replace the proxy or infer that an old hostname is free.
+- Hosted foundations and recovery evidence remain pending; source/PR completion is not a hosted Review 2 completion claim.
+
+---
+
+The original Plan follows unchanged.
+
 
 <a id="career-sources"></a>
 ### Research: three original employer postings
@@ -175,6 +203,33 @@ remain here so earlier links continue to work.
 </details>
 
 ## 2. RAG app + technical research
+
+### Review 2 Build — November 28, 2026
+
+**Changed**
+
+- Built the [separate RAG repository](https://github.com/jakai211/is373-devops-knowledge-assistant/tree/review2/build): real allowlisted import/checksums, paragraph chunking/overlap, actual normalized TF-IDF sparse embeddings, JSON persistence, cosine retrieval and chat citations with original and pinned source links. Four permitted Docker/Linux excerpts retain attribution and license texts.
+- Revised the Plan's Python/FastAPI + pgvector + neural model architecture to a dependency-free Node baseline so it runs without API credentials, model downloads or database setup. TF-IDF vectors are lexical, not neural semantic embeddings. [Research and tradeoffs](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/docs/RESEARCH.md) compare keyword, TF-IDF and deferred neural retrieval; storage/model alternatives remain documented.
+- Default answers are explicitly retrieval-only excerpts. Optional Groq adapter is implemented with timeout, bounded prompt/output, citation-ID validation and fallback; no live model request is claimed. [Free-model comparison](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/docs/FREE-MODELS.md) recommends trying Groq's limited free tier later, with Gemini privacy/training tradeoffs and Ollama memory/hosting costs explained. No account, billing or key was configured.
+- Added non-root/read-only Docker Compose and instructions to attach to the **existing** Traefik network using an unused hostname, with preflight, validation and rollback. Studio 2 informed app isolation/security headers/error handling; no credentials, auth records or learner text were copied.
+
+**Checked**
+
+- **11 local automated tests passed, zero skips/failures**, on Node v25.9.0. They cover real corpus import/offsets/vector norms, persistence/reload, hash/path rejection, retrieval caveats, unsupported questions, HTTP routes/limits and mocked provider behavior. Mocked generation is not live inference. [Checks and captured output](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/docs/CHECKS.md).
+- [Seven actual query traces](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/evidence/query-traces.json): 4 sources, 9 chunks, 290 vocabulary dimensions, 38,048 index bytes. E1–E4/E7 retrieved their expected source within top four for both TF-IDF and keyword baseline. E5 password request/E6 unrelated query abstained. **No measured retrieval improvement over baseline on this small set.** Timing/memory are single local observations, not production benchmarks.
+- Assistant browser submitted localhost-port, exit-127 and invented-password questions; observed correct cited passages/caveat or abstention and generation-disabled labeling. At a measured 319-pixel viewport there was no horizontal overflow. A desktop RAG layout or full accessibility audit was not established.
+- Local Docker daemon was unavailable. CI is configured to build the real image and exercise the Compose service and restart on an isolated network; actual PR result is separate from local tests. No droplet access, public HTTPS validation or real-provider check was performed.
+
+**Next**
+
+- User later enables the droplet and confirms existing nonsecret hostname/network details; perform preflight before deployment, then check TLS, source-backed response, restart and rollback in the actual environment.
+- User selects/creates a provider account later and enters any key privately in deployment settings. Run real generation/citation and quota-failure checks; until then retain source-only labeling.
+- Add actual learner/peer feedback when supplied. Semantic retrieval comparisons and broader evaluation remain future work; do not present them as measured. Hosted foundations remain incomplete.
+
+---
+
+The original Plan follows unchanged.
+
 
 **Research question:** Can a small, source-citing assistant help an IS373 student answer bounded Linux/container questions more reliably than keyword search alone? **Intended user:** a student deploying a first container who needs evidence and version limits, not an autonomous server administrator. Working title: **Linux/Docker Docs Assistant**. No command execution, arbitrary uploads, account secrets, web crawling or broad Linux support in the first version.
 
