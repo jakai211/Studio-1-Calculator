@@ -30,7 +30,7 @@ The [published course milestones](https://github.com/kaw393939/is373-studio/blob
 
 - Existing portfolio validator passed locally. Assistant browser observed 1280-pixel and 390-pixel layouts without horizontal overflow; Projects/About anchors and expanded evidence worked. [Check record](https://github.com/jakai211/little-hours-demo/blob/review2/devops-evidence/REVIEW2-CHECKS.md). No user usability test, complete accessibility audit or fresh deployment check is claimed.
 - Reviewed the existing Studio 1, little-hours and login/Studio 2 repositories as the same class progression. Preserved calculator history and LEARNING.md. AI observations do not fill the previously recorded learner gaps.
-- GitHub image CI status must be read from the build PR; it is not a deployment result.
+- [Portfolio PR #3](https://github.com/jakai211/little-hours-demo/pull/3) is open. [Image CI run 46165973701](https://github.com/jakai211/little-hours-demo/actions/runs/46165973701) passed source/config validation, image build and HTTP image checks on commit `7ec2790`; publication/deployment were skipped. This is not a deployment result.
 
 **Next**
 
@@ -218,7 +218,8 @@ remain here so earlier links continue to work.
 - **11 local automated tests passed, zero skips/failures**, on Node v25.9.0. They cover real corpus import/offsets/vector norms, persistence/reload, hash/path rejection, retrieval caveats, unsupported questions, HTTP routes/limits and mocked provider behavior. Mocked generation is not live inference. [Checks and captured output](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/docs/CHECKS.md).
 - [Seven actual query traces](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/evidence/query-traces.json): 4 sources, 9 chunks, 290 vocabulary dimensions, 38,048 index bytes. E1–E4/E7 retrieved their expected source within top four for both TF-IDF and keyword baseline. E5 password request/E6 unrelated query abstained. **No measured retrieval improvement over baseline on this small set.** Timing/memory are single local observations, not production benchmarks.
 - Assistant browser submitted localhost-port, exit-127 and invented-password questions; observed correct cited passages/caveat or abstention and generation-disabled labeling. At a measured 319-pixel viewport there was no horizontal overflow. A desktop RAG layout or full accessibility audit was not established.
-- Local Docker daemon was unavailable. CI is configured to build the real image and exercise the Compose service and restart on an isolated network; actual PR result is separate from local tests. No droplet access, public HTTPS validation or real-provider check was performed.
+- Local Docker daemon was unavailable. [RAG CI run 46165936640](https://github.com/jakai211/is373-devops-knowledge-assistant/actions/runs/46165936640) passed on commit `f682616`: Linux tests/evaluation, Compose validation, actual image build, source-backed query, restart and repeat query. These are isolated CI-container checks. No droplet access, public HTTPS validation or real-provider check was performed.
+- Both the RAG and this record branch are pushed. Their PR creation was blocked by GitHub connector HTTP 403 and a signed-out browser; no new permissions were granted. The portfolio PR is open. This record change is documentation-only; Studio 1 runtime/tests were not rerun.
 
 **Next**
 
