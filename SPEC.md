@@ -19,6 +19,8 @@ The [published course milestones](https://github.com/kaw393939/is373-studio/blob
 
 ### December 1 — hosted Build evidence
 
+**External verification:** [GitHub public-site check 46727209181](https://github.com/jakai211/is373-devops-knowledge-assistant/actions/runs/46727209181) passed: an external runner reached the portfolio and RAG assets over HTTPS and received a real generated, cited answer. [RAG tests/container build 46727208416](https://github.com/jakai211/is373-devops-knowledge-assistant/actions/runs/46727208416) also passed on source/evidence commit 3baefe2.
+
 **Changed:** Published the updated [portfolio](https://j5port.duckdns.org/) through its existing Apache container, retaining its design, original projects and Traefik infrastructure. [Code / PR](https://github.com/jakai211/little-hours-demo/pull/3). Introduction targets Deployment Engineer / DevOps; navigation, sourced projects and employer comparison are visible. AWS Graduate DevOps's Linux/troubleshooting emphasis shaped the lead deployment case study and operational evidence; this is a design rationale, not an eligibility claim. The RAG card links the live app and labels broader evaluation/peer feedback as in progress. SteamTrophies remains another class's portfolio contribution.
 
 **Checked:** Existing validator passed; actual public HTTPS request from the droplet returned 200 and the served content hash matched the uploaded file. [Hosted evidence](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/evidence/hosted-check.json) includes the role and RAG-link checks. Proxy, portfolio and calculator container identities were preserved; calculator page still returned 200. User reported “it worked” after the access question; no detailed usability observation is inferred. Assistant hosted browser access encountered connection resets, so hosted visual QA is not claimed.
@@ -214,6 +216,8 @@ remain here so earlier links continue to work.
 ## 2. RAG app + technical research
 
 ### December 1 — hosted Build evidence
+
+**External verification:** [GitHub public-site check 46727209181](https://github.com/jakai211/is373-devops-knowledge-assistant/actions/runs/46727209181) passed: an external runner reached the portfolio and RAG assets over HTTPS and received a real generated, cited answer. [RAG tests/container build 46727208416](https://github.com/jakai211/is373-devops-knowledge-assistant/actions/runs/46727208416) also passed on source/evidence commit 3baefe2.
 
 **Changed:** Deployed the [question-answering app](https://j5port.duckdns.org/rag/) on the same HTTPS site, preserving the existing proxy and calculator. [Repository](https://github.com/jakai211/is373-devops-knowledge-assistant/tree/review2/build), [technical research](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/docs/RESEARCH.md), [permitted source manifest](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/corpus/manifest.json). Groq is configured privately; no credential is committed.
 
