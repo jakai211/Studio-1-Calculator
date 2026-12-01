@@ -204,6 +204,9 @@ remain here so earlier links continue to work.
 
 ## 2. RAG app + technical research
 
+**December 1 live-generation update — Changed / Checked / Next:** Groq was privately configured locally. The adapter now accepts typographic citation brackets while retaining source-ID validation; 11 regression tests passed. A real local HTTP question about Docker exit 127 returned a generated, source-supported answer from openai/gpt-oss-20b with citation S1. [Actual answer, source and trace](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/evidence/groq-live-check.json); [checks, initial failures and limits](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/docs/CHECKS.md). This supersedes the earlier no-live-generation checkpoint for this one question only. Next: public hosting/HTTPS and broader model evaluation; no learner or peer feedback invented.
+
+
 ### Review 2 Build — November 28, 2026
 
 **Changed**
