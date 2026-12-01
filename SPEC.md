@@ -17,6 +17,15 @@ The [published course milestones](https://github.com/kaw393939/is373-studio/blob
 
 ## 1. Portfolio + career research
 
+### December 1 — hosted Build evidence
+
+**Changed:** Published the updated [portfolio](https://j5port.duckdns.org/) through its existing Apache container, retaining its design, original projects and Traefik infrastructure. [Code / PR](https://github.com/jakai211/little-hours-demo/pull/3). Introduction targets Deployment Engineer / DevOps; navigation, sourced projects and employer comparison are visible. AWS Graduate DevOps's Linux/troubleshooting emphasis shaped the lead deployment case study and operational evidence; this is a design rationale, not an eligibility claim. The RAG card links the live app and labels broader evaluation/peer feedback as in progress. SteamTrophies remains another class's portfolio contribution.
+
+**Checked:** Existing validator passed; actual public HTTPS request from the droplet returned 200 and the served content hash matched the uploaded file. [Hosted evidence](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/evidence/hosted-check.json) includes the role and RAG-link checks. Proxy, portfolio and calculator container identities were preserved; calculator page still returned 200. User reported “it worked” after the access question; no detailed usability observation is inferred. Assistant hosted browser access encountered connection resets, so hosted visual QA is not claimed.
+
+**Next:** User reviews the live introduction/navigation/project sections and supplies their own explanation and later peer feedback. Correct the existing contact email placeholder if desired. The earlier Plan/local-only checkpoints below are historical.
+
+
 ### Review 2 Build — November 28, 2026
 
 **Changed**
@@ -203,6 +212,15 @@ remain here so earlier links continue to work.
 </details>
 
 ## 2. RAG app + technical research
+
+### December 1 — hosted Build evidence
+
+**Changed:** Deployed the [question-answering app](https://j5port.duckdns.org/rag/) on the same HTTPS site, preserving the existing proxy and calculator. [Repository](https://github.com/jakai211/is373-devops-knowledge-assistant/tree/review2/build), [technical research](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/docs/RESEARCH.md), [permitted source manifest](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/corpus/manifest.json). Groq is configured privately; no credential is committed.
+
+**Checked:** [Actual hosted import, stored chunk, retrieved passage and generated answer](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/evidence/hosted-check.json). Question: “What does Docker exit status 127 mean?” Import: 4 sources / 9 chunks / 290 dimensions. Stored piece: `D1-exit-1-1ed75ad4be` in the persisted JSON index. The retrieved Docker exit-status passage says the contained command cannot be found; real `openai/gpt-oss-20b` generation explained command-not-found and cited `[S1]`. The check captures the exact answer and source rather than a mock. [After restart](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/evidence/hosted-check-after-restart.json), the app returned another generated response and the same corpus identity. Requests used normal TLS validation from the droplet; assistant local browser resets and the subsequent user “it worked” report are distinguished in [checks](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/docs/CHECKS.md#december-1-hosted-build-checkpoint). Eleven local tests passed; provider mock tests remain labeled separately from live checks.
+
+**Next:** Broader generation/citation evaluation, detailed learner explanation and later peer feedback. TF-IDF is lexical, not neural semantic embedding; one supported answer does not establish general accuracy. Citation-ID validation does not prove all factual claims. AI assistance covers implementation, research and checks; no missing learner reasoning is invented. Earlier pending-hosting statements below are historical.
+
 
 **December 1 live-generation update — Changed / Checked / Next:** Groq was privately configured locally. The adapter now accepts typographic citation brackets while retaining source-ID validation; 11 regression tests passed. A real local HTTP question about Docker exit 127 returned a generated, source-supported answer from openai/gpt-oss-20b with citation S1. [Actual answer, source and trace](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/evidence/groq-live-check.json); [checks, initial failures and limits](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/docs/CHECKS.md). This supersedes the earlier no-live-generation checkpoint for this one question only. Next: public hosting/HTTPS and broader model evaluation; no learner or peer feedback invented.
 
