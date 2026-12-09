@@ -1,5 +1,7 @@
 # Individual IS373 project record
 
+**Review 3 checked update · December 8, 2026.** New local, CI and hosted evidence appears in the two existing sections below. Earlier dated records remain historical. Codex performed these checks and drafted the updates; no learner explanation or peer feedback is inferred. Sathvik subsequently published a static guide on GitHub Pages; the separate FastAPI container host remains deferred.
+
 **Review 2 Build update · November 28, 2026.** Current user-supplied submission target: **December 1, 2026, 1 p.m. EST**. The earlier Plan dates and proposals below are preserved as historical context. The two dated Build updates distinguish implemented/local evidence from pending hosted foundations. AI drafted implementation and checks; no learner explanations or peer feedback are supplied by this update.
 
 **Plan review · November 17, 2026 · Jakai.** This extends the existing calculator record. The portfolio redesign and Linux/Docker RAG application are **planned**, not completed applications. Existing calculator evidence is retained below. SteamTrophies belongs to another class; it is not an IS373 deliverable or a claim of sole authorship. Private career reflection stays in Canvas.
@@ -16,6 +18,18 @@
 The [published course milestones](https://github.com/kaw393939/is373-studio/blob/main/docs/course/milestones.md) and [research-review template](https://github.com/kaw393939/is373-studio/blob/main/docs/templates/project-record.md) were inspected November 17. Plan is due November 17 at 1 p.m. Eastern; hosted foundations are required at Build, November 24. The authenticated Canvas page was not accessible during research; the public course source supplied the checklist.
 
 ## 1. Portfolio + career research
+
+### December 8 — Review 3 portfolio and group case study
+
+**Changed:** Added Linux Help Assistant as a group case study while preserving the repository's current multipage design, shared stylesheet, navigation and infrastructure. [Portfolio PR #4](https://github.com/jakai211/little-hours-demo/pull/4) contains the page and Projects card. Jakai's actual [Issue #1](https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues/1) establishes his path-specific `df`/`du` feedback; AI implementation is labeled separately. Sathvik's later [PR #4](https://github.com/Sathvik-Alla/is373-linux-help-assistant/pull/4) builds on the FastAPI/Chroma branch with source approval metadata, request limiting and scope corrections. It remains a retrieval-only deployment candidate, not a hosted generated RAG release. His [PR #3](https://github.com/Sathvik-Alla/is373-linux-help-assistant/pull/3) publishes the [static guide](https://sathvik-alla.github.io/is373-linux-help-assistant/), which uses phrase matching. Assistant retest returned cited df/du guidance and abstained on deletion; its local checks passed 10/10 phrase cases and 4/4 scope regressions, versus 6/10 for its keyword baseline. The separate FastAPI branch passed all 12 tests. These sets differ from the original seven-case vector comparison and are not general accuracy estimates. No learner retest or independent teammate implementation is inferred.
+
+**Local:** Seven-page link/navigation/assets check, Python validator and both existing Steam tests passed. Assistant browser inspected desktop and 390×844 case-study layout (375-pixel document width, no horizontal overflow); visible keyboard focus and skip-link navigation checked. [Detailed checks](https://github.com/jakai211/little-hours-demo/blob/review3/group-case-study/REVIEW3-CHECKS.md).
+
+**CI:** [Portfolio run 48152566051](https://github.com/jakai211/little-hours-demo/actions/runs/48152566051) passed validation, image build and actual image HTTP checks for `7419f5d`; PR deployment was skipped. A successful image check is not a live deployment.
+
+**Hosted:** Portfolio, personal RAG and calculator HTTPS endpoints returned 200 on December 8. Live portfolio still serves the older single-page design; the new group case study is not deployed. Existing server, proxy, routes and services were not changed. LinkedIn reached an authentication wall in browser and returned 999 to the automated checker, so contact identity/success remains unverified. The old live page's email is explicitly a placeholder; no address was invented. [HTTP link results](https://github.com/jakai211/little-hours-demo/blob/review3/group-case-study/review3-links.json).
+
+**Next:** Review/merge the portfolio PR and publish through the existing deployment workflow when ready; confirm LinkedIn/contact details. No new learner or peer usability report is supplied. SteamTrophies remains another class's portfolio evidence.
 
 ### December 1 — hosted Build evidence
 
@@ -214,6 +228,18 @@ remain here so earlier links continue to work.
 </details>
 
 ## 2. RAG app + technical research
+
+### December 8 — Review 3 persistence, citations and hosted questions
+
+**Changed/checked locally:** [Personal RAG PR #1](https://github.com/jakai211/is373-devops-knowledge-assistant/pull/1) targets the existing `review2/build` implementation. Added independent-process persistence/query and source-license/host rejection tests. [13 tests passed, zero skipped](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review3/verified-release/evidence/review3-tests.txt). Existing checks cover repeated-import identity, source hashes/path restrictions, version caveats, unsupported queries and mocked generation. This is local evidence, not a fresh production restart.
+
+**CI:** [Run 48152878729](https://github.com/jakai211/is373-devops-knowledge-assistant/actions/runs/48152878729) passed tests, evaluation, Compose validation, image build and service checks before/after restart on `bfded9b`.
+
+**Hosted:** [Actual December 8 responses](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review3/verified-release/evidence/review3-hosted.json) show four sources, nine chunks and the original corpus hash. Three of four supported questions generated cited answers; background-process question fell back to retrieved evidence. Password and unrelated-tennis requests both abstained. Browser keyboard submission, source disclosure and 390-pixel readability passed the limited assistant check. Port-binding warning and exit-127 meaning match their passages; cgroup resource examples go beyond the selected introduction, so complete claim-level faithfulness is not claimed. [Full review and limits](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review3/verified-release/docs/REVIEW3.md).
+
+**Historical reuse:** December 1 [after-restart evidence](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review2/build/evidence/hosted-check-after-restart.json), [external hosted CI](https://github.com/jakai211/is373-devops-knowledge-assistant/actions/runs/46727209181) and [container CI](https://github.com/jakai211/is373-devops-knowledge-assistant/actions/runs/46727208416) retain their original dates. No production restart, reimport or restore drill occurred December 8. Included licenses, pinned upstream provenance and allowlist checks establish the bounded corpus handling; arbitrary new sources are not automatically permitted.
+
+**Next:** Investigate intermittent generation fallback and review every generated claim against its passage. Learner interpretation and real peer feedback remain missing; passing checks cannot fill them. Personal RAG and the group Linux Help Assistant remain separate projects.
 
 ### December 1 — hosted Build evidence
 
