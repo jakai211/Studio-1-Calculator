@@ -19,6 +19,10 @@ The [published course milestones](https://github.com/kaw393939/is373-studio/blob
 
 ## 1. Portfolio + career research
 
+### December 8 — final live portfolio release
+
+[Live portfolio and group case study](https://j5port.duckdns.org/#linux-help-case) now includes the group project within the existing single-page design and Jakai's approved `jbf8@njit.edu` email link. [Deployed source 7634689 / PR #5](https://github.com/jakai211/little-hours-demo/pull/5) supersedes the earlier multipage proposal for publication. [Final checks](https://github.com/jakai211/little-hours-demo/blob/review3/live-finishing/REVIEW3-FINAL.md) record local validation, exact hosted content match, keyboard expansion of both case studies and 390-pixel viewport readability. All project/evidence URLs returned 200. LinkedIn authentication and historical AWS 404/Pump 500 are explicit source-link limits; no email delivery or physical-phone test is claimed. No fresh CI run is claimed for this branch; older CI is retained as dated evidence.
+
 ### December 8 — Review 3 portfolio and group case study
 
 **Changed:** Added Linux Help Assistant as a group case study while preserving the repository's current multipage design, shared stylesheet, navigation and infrastructure. [Portfolio PR #4](https://github.com/jakai211/little-hours-demo/pull/4) contains the page and Projects card. Jakai's actual [Issue #1](https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues/1) establishes his path-specific `df`/`du` feedback; AI implementation is labeled separately. Sathvik's later [PR #4](https://github.com/Sathvik-Alla/is373-linux-help-assistant/pull/4) builds on the FastAPI/Chroma branch with source approval metadata, request limiting and scope corrections. It remains a retrieval-only deployment candidate, not a hosted generated RAG release. His [PR #3](https://github.com/Sathvik-Alla/is373-linux-help-assistant/pull/3) publishes the [static guide](https://sathvik-alla.github.io/is373-linux-help-assistant/), which uses phrase matching. Assistant retest returned cited df/du guidance and abstained on deletion; its local checks passed 10/10 phrase cases and 4/4 scope regressions, versus 6/10 for its keyword baseline. The separate FastAPI branch passed all 12 tests. These sets differ from the original seven-case vector comparison and are not general accuracy estimates. No learner retest or independent teammate implementation is inferred.
@@ -228,6 +232,14 @@ remain here so earlier links continue to work.
 </details>
 
 ## 2. RAG app + technical research
+
+### December 8 — final hosted restart and repeat-import check
+
+[Live app](https://j5port.duckdns.org/rag/) retained four sources, nine chunks and the identical corpus hash after restarting only its container. Two hosted imports then produced byte-identical index files without duplicates. [Actual console operation record](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review3/verified-release/evidence/review3-operations.txt) distinguishes this fresh hosted check from the earlier local/CI and December 1 evidence. Startup briefly returned 502/404 before recovery; no uninterrupted-availability claim is made.
+
+[Final hosted answers and links](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review3/verified-release/evidence/review3-final-hosted.json): exit 127 generated a cited answer consistent with D1-exit's command-not-found passage; the private-password question abstained. Public data-index and environment-file URLs returned 404. Imports require server execution permission; corpus provenance/licenses and rejection tests remain linked in the earlier checks. The background-process prompt still fell back to retrieval-only; broader claim-level generation limits remain. No model-code fix is claimed.
+
+[Runtime version 0d2531c](https://github.com/jakai211/is373-devops-knowledge-assistant/tree/0d2531ca9ee118fa8f69c2855715d53f7a4f447b) · [Setup and actual deployment steps](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/review3/verified-release/docs/DEPLOYMENT.md#actual-december-1-deployment) · [Code, source manifest and tests](https://github.com/jakai211/is373-devops-knowledge-assistant/tree/review3/verified-release). Earlier dated limitations below describe their original checkpoints; this final hosted check supersedes the earlier statement that no December 8 restart/import occurred. These are assistant checks, not invented learner or teammate observations.
 
 ### December 8 — Review 3 persistence, citations and hosted questions
 
