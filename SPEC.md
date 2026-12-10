@@ -1,5 +1,7 @@
 # Individual IS373 project record
 
+**Review 4 Improve · December 10, 2026.** Current evidence is in the two Review 4 subsections below. This existing `review2/build-evidence` record now includes the previously published Review 3 history from `review3/checked-evidence`. Earlier pending statements describe their dated checkpoints. Real classmate feedback is supplied by Jakai; automated checks and drafting are Codex assistance, not a further peer retry.
+
 **Review 3 checked update · December 8, 2026.** New local, CI and hosted evidence appears in the two existing sections below. Earlier dated records remain historical. Codex performed these checks and drafted the updates; no learner explanation or peer feedback is inferred. Sathvik subsequently published a static guide on GitHub Pages; the separate FastAPI container host remains deferred.
 
 **Review 2 Build update · November 28, 2026.** Current user-supplied submission target: **December 1, 2026, 1 p.m. EST**. The earlier Plan dates and proposals below are preserved as historical context. The two dated Build updates distinguish implemented/local evidence from pending hosted foundations. AI drafted implementation and checks; no learner explanations or peer feedback are supplied by this update.
@@ -18,6 +20,18 @@
 The [published course milestones](https://github.com/kaw393939/is373-studio/blob/main/docs/course/milestones.md) and [research-review template](https://github.com/kaw393939/is373-studio/blob/main/docs/templates/project-record.md) were inspected November 17. Plan is due November 17 at 1 p.m. Eastern; hosted foundations are required at Build, November 24. The authenticated Canvas page was not accessible during research; the public course source supplied the checklist.
 
 ## 1. Portfolio + career research
+
+<a id="review4-portfolio"></a>
+### Review 4 Improve — portfolio and career research
+
+**Peer task and actual retry:** Identify the target role, find a demonstrated skill and its work, and locate Jakai's team contribution. The supplied classmate retry said: “The junior Deployment Engineer / DevOps goal is clear, and the calculator project shows your Docker deployment and HTTPS checks. On the live page I saw, I still had to open the Linux Help Assistant case study to find your df and du suggestion.” Their closing question was “Is there a different link for the updated version?” Reviewer identity, browser and exact test time were not supplied.
+
+**Issue → fix:** The discoverability problem and original review are recorded in [existing portfolio Review 4 feedback](https://github.com/jakai211/little-hours-demo/blob/improve/peer-feedback/REVIEW4.md). [Fix 6e7251d](https://github.com/jakai211/little-hours-demo/commit/6e7251d) moves the personal contribution and [original df/du issue #1](https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues/1) onto the visible project card, before the expandable case study. It identifies the proposed path-specific commands without claiming authorship of the entire team app. This keeps the existing design and both case studies while reducing the steps needed to find contribution evidence. The calculator case study supplies Docker/HTTPS checks for the selected junior Deployment Engineer / DevOps direction; career sources and comparisons remain below and in [PROJECT-SOURCES](https://github.com/jakai211/little-hours-demo/blob/improve/peer-feedback/PROJECT-SOURCES.md).
+
+**Actual check, December 10:** Before deployment the live HTML still hid the contribution inside details. After publishing the existing fix, trusted HTTPS returned HTML whose SHA-256 exactly matched the checked branch file; the contribution occurs before details. The existing portfolio structure/IDs/anchor validator passed. Calculator HTTPS still returned 200. These are Codex source/HTTP checks from the existing server, not a fresh browser usability test. Direct HTTPS from this workstation reset; no external-network or visual check is claimed. [Before](review4/before.json) · [After](review4/after.json).
+
+**Exact retry URL:** [Portfolio contribution card](https://j5port.duckdns.org/#linux-help-case), same site and URL; refresh to obtain the updated page. [Portfolio code](https://github.com/jakai211/little-hours-demo/tree/improve/peer-feedback). The classmate retry above found a remaining problem; no further classmate retry after this deployment has been supplied. Group review remains in the shared team record.
+
 
 ### December 8 — final live portfolio release
 
@@ -232,6 +246,22 @@ remain here so earlier links continue to work.
 </details>
 
 ## 2. RAG app + technical research
+
+<a id="review4-rag"></a>
+### Review 4 Improve — RAG app and technical research
+
+**Original tasks:** “How do I start a Docker container so it keeps running in the background?” and “How much does the annual billing plan cost?” These are the original questions recorded in [existing RAG Review 4 feedback](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/improve/peer-feedback/docs/REVIEW4.md).
+
+**Actual classmate retry supplied by Jakai:** “The RAG app gave docker run -d <IMAGE> again. Docker’s ‘Foreground and background’ passage backed it up, and the unrelated port-publishing passage still showed. Billing returned ‘Insufficient evidence,’ with no price or source.” The retry confirms the useful supported answer and appropriate abstention, but not a successful removal of irrelevant evidence. No additional peer retry is invented.
+
+**Issue → fix and reason:** [Fix 7902db8](https://github.com/jakai211/is373-devops-knowledge-assistant/commit/7902db8) retains answer-context hits scoring at least half the strongest hit, removing the weaker port-publishing overlap for this prompt. Complete qualifying parent passages remain available so warnings are not truncated. This small lexical-ranking heuristic is preferable here to rewriting the app or adding an unmeasured retrieval system; it is not factual confidence and can omit useful secondary passages. [Source manifest and licenses](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/improve/peer-feedback/corpus/manifest.json) · [Technical comparisons](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/improve/peer-feedback/docs/RESEARCH.md).
+
+**Actual checks, December 10:** All 14 local tests passed, including the exact two peer questions and the localhost/version-warning regression. The seven-question local evaluation retained the expected source for five supported prompts; both unsupported prompts abstained. This is a small smoke set, not general accuracy. [Tests](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/improve/peer-feedback/test/retrieval.test.mjs) · [Evaluation script](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/improve/peer-feedback/scripts/evaluate.mjs) · [Current evaluation trace](review4/query-traces.json).
+
+**Deployment and actual repeated questions:** The initial server inspection found image 0d2531c and the older unfiltered retrieval code, explaining why the peer still saw the port passage. The existing fix was deployed as is373-rag:7902db8 using the existing service, proxy and persistent volume. The final trusted-HTTPS check returned only D1-background for the original Docker question. Generation was unavailable on that request, so the UI correctly fell back to retrieved evidence; a newly generated successful answer is not claimed. Billing still returned insufficient-evidence, no sources and no price. Four sources, nine chunks and the corpus hash were unchanged. [Exact before trace](review4/before.json) · [Exact after trace](review4/after.json). These are Codex automated checks from the server, not another classmate retry. No fresh CI or production restart/recovery exercise is claimed.
+
+**Exact retry URL:** [Hosted personal RAG](https://j5port.duckdns.org/rag/) (unchanged). [Code](https://github.com/jakai211/is373-devops-knowledge-assistant/tree/improve/peer-feedback) · [Existing deployment/setup](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/improve/peer-feedback/docs/DEPLOYMENT.md#actual-december-1-deployment). After the user's scope clarification, further app/portfolio work is deferred. A further human retry of these deployed fixes remains unreported; generation reliability remains a limitation.
+
 
 ### December 8 — final hosted restart and repeat-import check
 
