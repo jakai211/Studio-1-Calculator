@@ -21,6 +21,8 @@ The [published course milestones](https://github.com/kaw393939/is373-studio/blob
 
 ## 1. Portfolio + career research
 
+**Final product, December 10:** [Submission page](https://j5port.duckdns.org/final/) links to the [portfolio article](https://j5port.duckdns.org/articles/portfolio/) and [RAG article](https://j5port.duckdns.org/articles/rag/). Existing design retained; research, contributions, feedback and fixes linked. [Final checks](https://github.com/jakai211/little-hours-demo/blob/improve/peer-feedback/FINAL-CHECKS.md).
+
 <a id="review4-portfolio"></a>
 ### Review 4 Improve — portfolio and career research
 
@@ -246,6 +248,8 @@ remain here so earlier links continue to work.
 </details>
 
 ## 2. RAG app + technical research
+
+**Final demo repair, December 10:** [Citation normalization fix 575e8b9](https://github.com/jakai211/is373-devops-knowledge-assistant/commit/575e8b9) corrects fallback caused by valid citations written as [ S1 ]. Unknown IDs remain rejected. All 15 local tests passed. [Final hosted trace](https://github.com/jakai211/is373-devops-knowledge-assistant/blob/improve/peer-feedback/evidence/final-demo.json) records generated answers on three background-question repeats and exit 127; billing abstained with no sources. This supersedes the earlier generation-fallback observation below but does not claim a further peer retry or guaranteed provider uptime.
 
 <a id="review4-rag"></a>
 ### Review 4 Improve — RAG app and technical research
